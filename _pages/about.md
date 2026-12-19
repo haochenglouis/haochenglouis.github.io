@@ -11,9 +11,13 @@ redirect_from:
 I am a Ph.D. student at HKBU, advised by Professor [Bo Han](https://bhanml.github.io) and 
 Professor [Yang Liu](http://www.yliuu.com). Previously, I worked or interned at Tencent YouTu Lab, collaborating with [Fanxu Meng](https://fxmeng.github.io), [Ke Li](https://keli.info), [Xing Sun](https://www.sunxing.org); ByteDance AI Lab, collaborating with [Xiaoying Zhang](https://scholar.google.com/citations?user=lwKg4C4AAAAJ&hl=en), [Yang Liu](http://www.yliuu.com); Alibaba DAMO Academy, collaborating with [Qingsong Wen](https://sites.google.com/site/qingsongwen8/), [Liang Sun](https://scholar.google.com/citations?user=8JbrsgUAAAAJ&hl=en).
 
-I focus on Data-Centric AI, with the goal of developing **robust** and **reliable** data engines that drive AI systems. My work has been published in top-tier AI and CV venues, including ICLR, NeurIPS, ICML, and CVPR, with 10+ first author or co-first author papers and 2000+ citations.
+I focus on Data-Centric AI, with the goal of developing **robust** and **reliable** data engines that drive AI systems. My work has been published in top-tier AI and CV venues, including ICLR, NeurIPS, ICML, and CVPR, with 10+ first author or co-first author papers and 3000+ citations.
 
 ## Selected Publications 
+
+On the Robustness of Targeted Instruction Data Selection and Beyond (**ICLR 2027**)  
+**Hao Cheng**, Na Di, Rui Zhang, Yuchen Tian, Jiaheng Wei, Bo Han.  
+[paper](https://openreview.net/pdf?id=SRSOSB9mDm) [code to be released](https://haochenglouis.github.io) 
 
 Task-Aware Data Selection via Proxy-Label Enhanced Distribution Matching for LLM Finetuning (**ICLR 2026**)  
 **Hao Cheng**, Rui Zhang\*, Ling Li, Na Di, Jiaheng Wei, Zhaowei Zhu, Bo Han.  
