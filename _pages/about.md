@@ -20,7 +20,7 @@ On the Robustness of Targeted Instruction Data Selection and Beyond (**ICLR 2027
 [paper](https://openreview.net/pdf?id=SRSOSB9mDm) [code to be released](https://haochenglouis.github.io) 
 
 Task-Aware Data Selection via Proxy-Label Enhanced Distribution Matching for LLM Finetuning (**ICLR 2026**)  
-**Hao Cheng**, Rui Zhang\*, Ling Li, Na Di, Jiaheng Wei, Zhaowei Zhu, Bo Han.  
+**Hao Cheng\***, Rui Zhang\*, Ling Li, Na Di, Jiaheng Wei, Zhaowei Zhu, Bo Han.  
 [paper](https://openreview.net/pdf?id=R40WoYbYab) [code](https://github.com/haochenglouis/TADS) 
 
 RobustTSF: Towards Theory and Design of Robust Time Series Forecasting with Anomalies (**ICLR 2024**)  
