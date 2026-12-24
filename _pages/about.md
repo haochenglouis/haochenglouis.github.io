@@ -15,9 +15,6 @@ I focus on Data-Centric AI, with the goal of developing **robust** and **reliabl
 
 ## Selected Publications 
 
-On the Robustness of Targeted Instruction Data Selection and Beyond (**ICLR 2027**)  
-**Hao Cheng**, Na Di, Rui Zhang, Yuchen Tian, Jiaheng Wei, Bo Han.  
-[paper](https://openreview.net/pdf?id=SRSOSB9mDm) [code to be released](https://haochenglouis.github.io) 
 
 Task-Aware Data Selection via Proxy-Label Enhanced Distribution Matching for LLM Finetuning (**ICLR 2026**)  
 **Hao Cheng\***, Rui Zhang\*, Ling Li, Na Di, Jiaheng Wei, Zhaowei Zhu, Bo Han.  
